@@ -27,3 +27,8 @@ npm run build   # TypeScript 类型检查并构建生产包
 ```bash
 SS_TOOLS_DIR=/path/to/SS_tools npm test
 ```
+
+## 开源协议与声明
+
+本项目采用 [MIT License](./LICENSE) 开源，仅供个人学习、研究、技术演示及数据隐私保护使用，请勿用于任何违反当地法律法规的用途。
+
