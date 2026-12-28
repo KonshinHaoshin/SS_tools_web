@@ -1,0 +1,9 @@
+{
+  "name": "鸭鸭图 Web 版 (SS_tools Web)",
+  "short_name": "鸭鸭图",
+  "description": "纯浏览器本地运行的鸭鸭图隐写编解码工具，支持图片、视频、文本隐写与密码保护，完全兼容 copyangle/SS_tools",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#f59e0b"
+}
